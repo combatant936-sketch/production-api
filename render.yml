@@ -21,10 +21,10 @@ services:
       - key: MAX_RETRIES
         value: "3"
       - key: PRIMARY_MODEL
-        value: gpt-4o-mini
+        value: gemini-2.5-flash
       - key: FALLBACK_MODEL
-        value: gpt-4o-mini
-      - key: OPENAI_API_KEY
+        value: gemini-2.5-flash
+      - key: GEMINI_API_KEY
         sync: false  # Must be set manually — NEVER commit secrets
       - key: LANGCHAIN_API_KEY
         sync: false  # Must be set manually
